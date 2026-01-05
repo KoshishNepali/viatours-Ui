@@ -50,6 +50,10 @@ body {
   text-decoration: none;
   color: var(--text-color);
 }
+
+.menu-item-list a:hover {
+  color: var(--primary-color);
+}
 .cta button {
   padding: 12px 30px;
   border-radius: 20px;
@@ -70,29 +74,89 @@ body {
 
 /* hero section start */
 .hero-section {
-  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0,0,0,0.2)),
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.2)),
     url("./images/hero-section-background.png");
   height: 700px;
   background-repeat: no-repeat;
   background-position: center;
   background-size: cover;
+  position: relative;
 }
 
-.hero-section__header{
-    font-size: 70px;
-    line-height: 84px;
-    font-weight: 500;
-    color: white;
-    text-align: center;
-    padding-top:100px;
+.hero-section__header {
+  font-size: 70px;
+  line-height: 84px;
+  font-weight: 500;
+  color: white;
+  text-align: center;
+  padding-top: 100px;
 }
 
-.hero-section__description{
-    font-size: 16px;
-    color: white;
-    text-align: center;
-    font-weight: 400;
-    line-height: 24px;
-    letter-spacing: 1.5px;
+.hero-section__description {
+  font-size: 16px;
+  color: white;
+  text-align: center;
+  font-weight: 400;
+  line-height: 24px;
+  letter-spacing: 1.5px;
 }
+.hero-section__main-container {
+  position: absolute;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -30%);
+}
+
+.hero-section__box {
+  height: 80px;
+  width: 850px;
+  background-color: white;
+  border-radius: 12px;
+  display: flex;
+  padding: 10px 14px;
+  align-items: center;
+  margin-top: 30px;
+}
+.hero-section__search-box1 {
+  flex: 1;
+  display: flex;
+  justify-content: space-around;
+}
+
+.search-button {
+  width: 140px;
+  height: 60px;
+  border-radius: 12px;
+  background-color: var(--primary-color);
+  border: 1px solid var(--primary-color);
+  font-size: 16px;
+  line-height: 28px;
+  color: white;
+}
+
+.box-container {
+  display: flex;
+  gap: 8px;
+}
+
+.box-container__box {
+  height: 50px;
+  width: 50px;
+  border: 1px solid #e7e6e6;
+  border-radius: 12px;
+}
+
+.box-container__text h5 {
+  font-size: 14px;
+  line-height: 24px;
+  font-weight: 400;
+  color: #05073c;
+}
+
+.box-container__text p {
+  font-size: 13px;
+  line-height: 20px;
+  color: #717171;
+}
+
 /* hero section end */
